@@ -1,19 +1,3 @@
-"""
-app.py
-------
-Streamlit dashboard for the Customer Churn Prediction mini-project.
-
-Features (per SRS section 3.3):
-- Upload/select a CSV of new customer records
-- Display predictions (churn / no churn) in a table
-- Show at least one chart
-- Display the model's test-set accuracy
-- Single-customer prediction via input fields (stretch goal)
-
-Run:
-    streamlit run app.py
-"""
-
 import os
 import pickle
 
